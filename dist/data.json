@@ -1,14 +1,37 @@
 {
-  "generated_at": "2026-12-31T10:28:54.955095+00:00",
+  "generated_at": "2026-12-31T18:34:06.912576+00:00",
   "events": [
     {
-      "event_id": "opensky:New Zealand:2026-12-31",
-      "lat": -40.9,
-      "lon": 174.89,
-      "region_name": "New Zealand",
-      "country": "New Zealand",
+      "event_id": "opensky:Philippines:2026-12-31",
+      "lat": 12.88,
+      "lon": 121.77,
+      "region_name": "Philippines",
+      "country": "Philippines",
       "asn": null,
-      "timestamp_start": "2026-12-31T10:26:48.914067+00:00",
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "disaster",
+      "cause_subtype": "earthquake",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "medium",
+      "severity_score": 0.7096774193548387,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Southeast Asia",
+        "ASEAN",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:South Korea:2026-12-31",
+      "lat": 35.91,
+      "lon": 127.77,
+      "region_name": "South Korea",
+      "country": "South Korea",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
       "timestamp_end": null,
       "duration_hours": null,
       "cause": "unexplained",
@@ -16,10 +39,229 @@
       "source_type": "structured",
       "source_name": "OpenSky Network",
       "confidence": "low",
-      "severity_score": 0.6923076923076923,
-      "updated_at": "2026-12-31T10:26:48.933916+00:00",
+      "severity_score": 0.41509433962264153,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "East Asia",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:Malaysia:2026-12-31",
+      "lat": 4.21,
+      "lon": 101.98,
+      "region_name": "Malaysia",
+      "country": "Malaysia",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.46153846153846156,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Southeast Asia",
+        "ASEAN",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:Japan:2026-12-31",
+      "lat": 36.2,
+      "lon": 138.25,
+      "region_name": "Japan",
+      "country": "Japan",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (BrainCipher)",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "medium",
+      "severity_score": 0.779874213836478,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "East Asia",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:Australia:2026-12-31",
+      "lat": -25.27,
+      "lon": 133.78,
+      "region_name": "Australia",
+      "country": "Australia",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (m3rx)",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "medium",
+      "severity_score": 0.8095238095238095,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
       "regions": [
         "Oceania"
+      ]
+    },
+    {
+      "event_id": "opensky:China:2026-12-31",
+      "lat": 35.86,
+      "lon": 104.2,
+      "region_name": "China",
+      "country": "China",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (Shiba)",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.5275590551181102,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "East Asia",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:Thailand:2026-12-31",
+      "lat": 15.87,
+      "lon": 100.99,
+      "region_name": "Thailand",
+      "country": "Thailand",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.4444444444444444,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Southeast Asia",
+        "ASEAN",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:Indonesia:2026-12-31",
+      "lat": -0.79,
+      "lon": 113.92,
+      "region_name": "Indonesia",
+      "country": "Indonesia",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "disaster",
+      "cause_subtype": "earthquake",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "high",
+      "severity_score": 0.84375,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Southeast Asia",
+        "ASEAN",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "opensky:New Zealand:2026-12-31",
+      "lat": -40.9,
+      "lon": 174.89,
+      "region_name": "New Zealand",
+      "country": "New Zealand",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.5641025641025641,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Oceania"
+      ]
+    },
+    {
+      "event_id": "opensky:Luxembourg:2026-12-31",
+      "lat": 49.82,
+      "lon": 6.13,
+      "region_name": "Luxembourg",
+      "country": "Luxembourg",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.5,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "event_id": "opensky:Sweden:2026-12-31",
+      "lat": 60.13,
+      "lon": 18.64,
+      "region_name": "Sweden",
+      "country": "Sweden",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.5675675675675675,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "event_id": "opensky:Norway:2026-12-31",
+      "lat": 60.47,
+      "lon": 8.47,
+      "region_name": "Norway",
+      "country": "Norway",
+      "asn": null,
+      "timestamp_start": "2026-12-31T18:32:28.050262+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (Sanguis)",
+      "source_type": "structured",
+      "source_name": "OpenSky Network",
+      "confidence": "low",
+      "severity_score": 0.6666666666666667,
+      "updated_at": "2026-12-31T18:32:28.071799+00:00",
+      "regions": [
+        "Europe"
       ]
     },
     {
@@ -104,7 +346,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04024255788313125,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -125,7 +367,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.034178610804851184,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -146,7 +388,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.020774091627172142,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -343,27 +585,6 @@
       ]
     },
     {
-      "event_id": "opensky:Luxembourg:2026-12-31",
-      "lat": 49.82,
-      "lon": 6.13,
-      "region_name": "Luxembourg",
-      "country": "Luxembourg",
-      "asn": null,
-      "timestamp_start": "2026-12-31T02:20:39.925362+00:00",
-      "timestamp_end": null,
-      "duration_hours": null,
-      "cause": "unexplained",
-      "cause_subtype": null,
-      "source_type": "structured",
-      "source_name": "OpenSky Network",
-      "confidence": "low",
-      "severity_score": 0.6875,
-      "updated_at": "2026-12-31T02:20:39.946167+00:00",
-      "regions": [
-        "Europe"
-      ]
-    },
-    {
       "event_id": "opensky:Morocco:2026-12-31",
       "lat": 31.79,
       "lon": -7.09,
@@ -421,27 +642,6 @@
       "source_name": "OpenSky Network",
       "confidence": "low",
       "severity_score": 0.8764044943820225,
-      "updated_at": "2026-12-31T02:20:39.946167+00:00",
-      "regions": [
-        "Europe"
-      ]
-    },
-    {
-      "event_id": "opensky:Sweden:2026-12-31",
-      "lat": 60.13,
-      "lon": 18.64,
-      "region_name": "Sweden",
-      "country": "Sweden",
-      "asn": null,
-      "timestamp_start": "2026-12-31T02:20:39.925362+00:00",
-      "timestamp_end": null,
-      "duration_hours": null,
-      "cause": "unexplained",
-      "cause_subtype": null,
-      "source_type": "structured",
-      "source_name": "OpenSky Network",
-      "confidence": "low",
-      "severity_score": 0.8918918918918919,
       "updated_at": "2026-12-31T02:20:39.946167+00:00",
       "regions": [
         "Europe"
@@ -534,27 +734,6 @@
       ]
     },
     {
-      "event_id": "opensky:Norway:2026-12-31",
-      "lat": 60.47,
-      "lon": 8.47,
-      "region_name": "Norway",
-      "country": "Norway",
-      "asn": null,
-      "timestamp_start": "2026-12-31T02:20:39.925362+00:00",
-      "timestamp_end": null,
-      "duration_hours": null,
-      "cause": "cyber",
-      "cause_subtype": "Ransomware claim (Sanguis)",
-      "source_type": "structured",
-      "source_name": "OpenSky Network",
-      "confidence": "medium",
-      "severity_score": 0.8571428571428572,
-      "updated_at": "2026-12-31T02:20:39.946167+00:00",
-      "regions": [
-        "Europe"
-      ]
-    },
-    {
       "event_id": "opensky:Hungary:2026-12-31",
       "lat": 47.16,
       "lon": 19.5,
@@ -571,6 +750,92 @@
       "confidence": "low",
       "severity_score": 0.9464285714285714,
       "updated_at": "2026-12-31T02:20:39.946167+00:00",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "event_id": "ripe:AT:2026-12-31",
+      "lat": 47.52,
+      "lon": 14.55,
+      "region_name": "Austria",
+      "country": "Austria",
+      "asn": null,
+      "timestamp_start": "2026-12-31T00:00:00+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (thegentlemen)",
+      "source_type": "structured",
+      "source_name": "RIPE Atlas",
+      "confidence": "low",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "event_id": "ripe:PT:2026-12-31",
+      "lat": 39.4,
+      "lon": -8.22,
+      "region_name": "Portugal",
+      "country": "Portugal",
+      "asn": null,
+      "timestamp_start": "2026-12-31T00:00:00+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (Wasp)",
+      "source_type": "structured",
+      "source_name": "RIPE Atlas",
+      "confidence": "medium",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "event_id": "ripe:TH:2026-12-31",
+      "lat": 15.87,
+      "lon": 100.99,
+      "region_name": "Thailand",
+      "country": "Thailand",
+      "asn": null,
+      "timestamp_start": "2026-12-31T00:00:00+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "unexplained",
+      "cause_subtype": null,
+      "source_type": "structured",
+      "source_name": "RIPE Atlas",
+      "confidence": "low",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
+      "regions": [
+        "Southeast Asia",
+        "ASEAN",
+        "Asia"
+      ]
+    },
+    {
+      "event_id": "ripe:IT:2026-12-31",
+      "lat": 41.87,
+      "lon": 12.57,
+      "region_name": "Italy",
+      "country": "Italy",
+      "asn": null,
+      "timestamp_start": "2026-12-31T00:00:00+00:00",
+      "timestamp_end": null,
+      "duration_hours": null,
+      "cause": "cyber",
+      "cause_subtype": "Ransomware claim (lockbit5)",
+      "source_type": "structured",
+      "source_name": "RIPE Atlas",
+      "confidence": "medium",
+      "severity_score": 0.15,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -634,7 +899,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -655,8 +920,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -677,8 +942,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.3,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.2,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -695,12 +960,12 @@
       "timestamp_end": null,
       "duration_hours": null,
       "cause": "cyber",
-      "cause_subtype": "Ransomware claim (Syntax)",
+      "cause_subtype": "Ransomware claim (m3rx)",
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Oceania"
       ]
@@ -721,7 +986,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -784,8 +1049,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.4,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.45,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -805,8 +1070,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "low",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -827,8 +1092,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.45,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -849,8 +1114,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.35,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -870,8 +1135,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.5,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.6,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -889,8 +1154,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "low",
-      "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.65,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -910,8 +1175,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.25,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -1233,7 +1498,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.028187337380745858,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -1255,7 +1520,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.21326164874551967,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -1319,7 +1584,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.017027863777089758,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -1341,7 +1606,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.06439618472813491,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -1472,7 +1737,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.01393188854489169,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -1792,7 +2057,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -1812,8 +2077,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "low",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -1964,7 +2229,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -1985,7 +2250,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -2049,8 +2314,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "high",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -2095,7 +2360,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -2181,7 +2446,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -2332,7 +2597,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -2374,8 +2639,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "high",
-      "severity_score": 0.85,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.6,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -2394,7 +2659,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.5,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -2436,8 +2701,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.3,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -3253,7 +3518,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -3275,7 +3540,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -3405,7 +3670,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -3536,7 +3801,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Oceania"
       ]
@@ -3662,8 +3927,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.15,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -3706,7 +3971,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -3727,7 +3992,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.4,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -3745,8 +4010,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -3923,7 +4188,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7908847184986595,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -3944,7 +4209,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.06207259337190951,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -4098,7 +4363,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4119,7 +4384,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4140,7 +4405,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7828418230563002,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4161,7 +4426,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8284182305630027,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4182,7 +4447,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8230563002680965,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4203,7 +4468,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4224,7 +4489,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7801608579088471,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -4663,7 +4928,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012847965738758016,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -4749,7 +5014,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -4771,7 +5036,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -4794,7 +5059,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -4903,7 +5168,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -5009,7 +5274,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -5140,7 +5405,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -5161,7 +5426,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -5225,7 +5490,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -5247,7 +5512,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -5268,7 +5533,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.45,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -5287,7 +5552,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.016871165644171793,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -5309,7 +5574,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7533512064343164,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5330,7 +5595,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.010736196319018454,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -5483,7 +5748,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7908847184986595,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5504,7 +5769,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.22033898305084743,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -5525,7 +5790,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.010736196319018454,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -5547,7 +5812,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5568,7 +5833,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5589,7 +5854,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.37037037037037035,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -5610,7 +5875,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8123324396782842,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5631,7 +5896,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5738,7 +6003,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5759,7 +6024,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5780,7 +6045,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.012269938650306789,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -5802,7 +6067,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5956,7 +6221,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.806970509383378,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5977,7 +6242,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8310991957104558,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -5998,7 +6263,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7962466487935657,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -6019,7 +6284,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -6040,7 +6305,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7935656836461126,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -6061,7 +6326,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -6720,7 +6985,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -6742,7 +7007,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -6914,7 +7179,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -6935,7 +7200,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -6956,7 +7221,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.6,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -6975,7 +7240,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.022618787632982862,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -6997,7 +7262,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.013246860769973834,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -7019,7 +7284,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7040,7 +7305,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7319,7 +7584,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7560321715817695,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7340,7 +7605,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010362086494095535,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -7495,7 +7760,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7516,7 +7781,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7613941018766757,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7581,7 +7846,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7640750670241288,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7602,7 +7867,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.06733298264071541,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -7624,7 +7889,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7533512064343164,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7645,7 +7910,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -7984,7 +8249,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7721179624664879,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8005,7 +8270,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7560321715817695,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8026,7 +8291,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8047,7 +8312,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8068,7 +8333,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8089,7 +8354,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.806970509383378,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8110,7 +8375,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7587131367292226,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8131,7 +8396,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8152,7 +8417,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7506702412868633,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8173,7 +8438,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7721179624664879,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8194,7 +8459,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7587131367292226,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -8281,7 +8546,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -8688,7 +8953,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -8709,7 +8974,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.45,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -8772,7 +9037,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -8792,8 +9057,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.15,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -8858,7 +9123,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -9261,7 +9526,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010205677641354494,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -9283,7 +9548,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7721179624664879,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9304,7 +9569,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7640750670241288,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9325,7 +9590,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7533512064343164,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9476,7 +9741,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9497,7 +9762,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9518,7 +9783,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7613941018766757,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9626,7 +9891,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9647,7 +9912,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7721179624664879,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9668,7 +9933,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9689,7 +9954,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9710,7 +9975,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9731,7 +9996,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9752,7 +10017,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7908847184986595,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9773,7 +10038,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9902,7 +10167,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -9987,7 +10252,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -10099,7 +10364,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Africa"
       ]
@@ -10206,7 +10471,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -10420,7 +10685,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -10442,7 +10707,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -10530,7 +10795,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -10573,7 +10838,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -10615,7 +10880,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -10637,7 +10902,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -10677,7 +10942,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.4,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -11167,7 +11432,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7587131367292226,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11188,7 +11453,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.02015838732901365,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -11210,7 +11475,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016949152542372836,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11231,7 +11496,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8150134048257373,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11252,7 +11517,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.014830508474576232,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11273,7 +11538,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010593220338983023,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11294,7 +11559,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012711864406779627,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11491,7 +11756,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11512,7 +11777,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.028052153299091276,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11533,7 +11798,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012711864406779627,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11554,7 +11819,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11575,7 +11840,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.050037341299477234,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11596,7 +11861,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010593220338983023,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11617,7 +11882,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11638,7 +11903,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8016085790884718,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11747,7 +12012,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7801608579088471,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11768,7 +12033,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -11789,7 +12054,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.05516052574876107,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11810,7 +12075,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.028052153299091276,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11831,7 +12096,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8070667414469994,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -11853,7 +12118,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.981491867638811,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -11875,7 +12140,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -11897,7 +12162,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9380530973451328,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -11920,7 +12185,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9298245614035088,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -11943,7 +12208,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -11966,7 +12231,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.9344262295081968,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -11987,7 +12252,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9344608879492601,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12010,7 +12275,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.9156193895870736,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -12032,7 +12297,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.9418604651162791,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -12054,7 +12319,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9441860465116279,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -12076,7 +12341,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12097,7 +12362,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.8625,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12118,7 +12383,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8518518518518519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12140,7 +12405,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8198324022346368,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12161,7 +12426,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8947368421052632,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia",
@@ -12184,7 +12449,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.7878787878787878,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12205,7 +12470,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.8666666666666667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": []
     },
     {
@@ -12224,7 +12489,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12245,7 +12510,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8260869565217391,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -12267,7 +12532,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8853383458646616,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -12289,7 +12554,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -12311,7 +12576,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7697841726618705,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12332,7 +12597,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8701298701298701,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -12354,7 +12619,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8653846153846154,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12377,7 +12642,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8125,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12398,7 +12663,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9166666666666666,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -12420,7 +12685,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9368421052631579,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12441,7 +12706,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8085106382978724,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12462,7 +12727,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8333333333333334,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -12484,7 +12749,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.8275862068965517,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12507,7 +12772,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8646153846153846,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12528,7 +12793,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9047619047619048,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12549,7 +12814,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9117647058823529,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12571,7 +12836,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8636363636363636,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -12592,7 +12857,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8928571428571429,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -12614,7 +12879,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8666666666666667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12636,7 +12901,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9209197980931015,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -12658,7 +12923,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12680,7 +12945,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7936507936507937,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12702,7 +12967,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.7904191616766467,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -12724,7 +12989,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.8333333333333334,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -12745,7 +13010,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8493670886075949,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -12767,7 +13032,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.7857142857142857,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -12789,7 +13054,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8771929824561404,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12812,7 +13077,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8055555555555556,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12835,7 +13100,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.33134328358208953,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12856,7 +13121,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7728547392035895,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -12878,7 +13143,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.7657657657657657,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -12900,7 +13165,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -12923,7 +13188,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": []
     },
     {
@@ -12942,7 +13207,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12963,7 +13228,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8776978417266187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -12984,7 +13249,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13007,7 +13272,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13028,7 +13293,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -13050,7 +13315,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9953488372093023,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -13072,7 +13337,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9897435897435898,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13093,7 +13358,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13114,7 +13379,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13136,7 +13401,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13157,7 +13422,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9865951742627346,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13178,7 +13443,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13200,7 +13465,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13222,7 +13487,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.7875,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13243,7 +13508,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9506172839506173,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13266,7 +13531,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7925925925925926,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13288,7 +13553,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9230769230769231,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -13310,7 +13575,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.857242339832869,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -13332,7 +13597,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8868715083798883,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13353,7 +13618,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8641975308641976,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -13375,7 +13640,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.868421052631579,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia",
@@ -13398,7 +13663,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.7878787878787878,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13419,7 +13684,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8230088495575221,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13442,7 +13707,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9565217391304348,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -13464,7 +13729,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8195488721804511,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -13486,7 +13751,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9166666666666666,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13509,7 +13774,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9615384615384616,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -13531,7 +13796,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.9836065573770492,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13552,7 +13817,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8484848484848485,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -13574,7 +13839,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.9038461538461539,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13597,7 +13862,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8611111111111112,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -13619,7 +13884,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.9672131147540983,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -13641,7 +13906,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13662,7 +13927,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.851063829787234,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13683,7 +13948,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8571428571428572,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -13705,7 +13970,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.813953488372093,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -13727,7 +13992,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8333333333333334,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -13749,7 +14014,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.896551724137931,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -13772,7 +14037,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7549407114624506,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -13793,7 +14058,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.8095238095238095,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -13814,7 +14079,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "low",
       "severity_score": 0.7857142857142857,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -13836,7 +14101,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8066666666666666,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13858,7 +14123,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.9461077844311377,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -13880,7 +14145,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "high",
       "severity_score": 0.7777777777777778,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -13901,7 +14166,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -13988,7 +14253,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -14009,7 +14274,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7908847184986595,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -14612,7 +14877,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -14654,7 +14919,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -14720,7 +14985,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.3,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -14739,7 +15004,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -15143,7 +15408,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8284182305630027,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15164,7 +15429,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016949152542372836,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -15185,7 +15450,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15338,7 +15603,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.02506451865175574,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -15360,7 +15625,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.014329580348004134,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -15381,7 +15646,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8445040214477212,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15402,7 +15667,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7721179624664879,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15423,7 +15688,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010593220338983023,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -15532,7 +15797,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8471849865951743,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15553,7 +15818,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8150134048257373,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15574,7 +15839,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.839142091152815,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15595,7 +15860,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8230563002680965,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -15914,7 +16179,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -16086,7 +16351,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -16108,7 +16373,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -16129,7 +16394,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -16151,7 +16416,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -16194,7 +16459,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -16344,7 +16609,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Oceania"
       ]
@@ -16407,7 +16672,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -16426,7 +16691,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -16468,7 +16733,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.010593220338983023,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -16725,7 +16990,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.839142091152815,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16746,7 +17011,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8150134048257373,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16767,7 +17032,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8203753351206434,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16788,7 +17053,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16895,7 +17160,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010235414534288667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -16916,7 +17181,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16937,7 +17202,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16958,7 +17223,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7774798927613941,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -16979,7 +17244,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.25325884543761634,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17000,7 +17265,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8096514745308311,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17021,7 +17286,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8176943699731903,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17042,7 +17307,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7560321715817695,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17063,7 +17328,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7694369973190349,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17216,7 +17481,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8364611260053619,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17237,7 +17502,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7962466487935657,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17258,7 +17523,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17279,7 +17544,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.839142091152815,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17300,7 +17565,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8337801608579088,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17321,7 +17586,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7908847184986595,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -17342,7 +17607,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010235414534288667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17363,7 +17628,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04347826086956519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -17385,7 +17650,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "Asia"
@@ -17407,7 +17672,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.07608695652173914,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17428,7 +17693,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.040590405904059046,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17449,7 +17714,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17470,7 +17735,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.019283746556473802,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -17492,7 +17757,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03431372549019607,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17513,7 +17778,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022580645161290325,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17534,7 +17799,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.022364217252396124,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -17555,7 +17820,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.032258064516129004,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17576,7 +17841,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016997167138810165,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17597,7 +17862,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.12570356472795496,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17618,7 +17883,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03804347826086951,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17639,7 +17904,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.13636363636363635,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -17661,7 +17926,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.01062215477996964,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -17683,7 +17948,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022727272727272707,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -17705,7 +17970,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.11290322580645162,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17726,7 +17991,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.05785123966942152,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17747,7 +18012,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03870967741935483,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17768,7 +18033,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011925042589437829,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -17789,7 +18054,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.12727272727272732,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17810,7 +18075,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.024561403508771895,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17831,7 +18096,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010526315789473717,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17852,7 +18117,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.07407407407407407,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17873,7 +18138,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.016949152542372836,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17894,7 +18159,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.033653846153846145,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -17916,7 +18181,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012704174228675091,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -17939,7 +18204,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011725293132328285,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17960,7 +18225,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04575163398692805,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -17981,7 +18246,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012269938650306789,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -18003,7 +18268,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -18024,7 +18289,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8176943699731903,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -18468,7 +18733,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -18619,7 +18884,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -18770,7 +19035,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -18920,7 +19185,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -18985,7 +19250,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 1.0,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -19006,7 +19271,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -19093,7 +19358,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -19156,7 +19421,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -19175,7 +19440,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.0102810679801415,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -19197,7 +19462,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010235414534288667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19218,7 +19483,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04347826086956519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -19240,7 +19505,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "Asia"
@@ -19262,7 +19527,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.07608695652173914,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19283,7 +19548,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.040590405904059046,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19304,7 +19569,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19325,7 +19590,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.019283746556473802,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -19347,7 +19612,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03431372549019607,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19368,7 +19633,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022580645161290325,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19389,7 +19654,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.022364217252396124,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -19410,7 +19675,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03500000000000003,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19431,7 +19696,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.032258064516129004,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19452,7 +19717,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016997167138810165,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19473,7 +19738,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.013133208255159512,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19494,7 +19759,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03804347826086951,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19515,7 +19780,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.13636363636363635,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -19537,7 +19802,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.01062215477996964,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -19559,7 +19824,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022727272727272707,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -19581,7 +19846,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.11290322580645162,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19602,7 +19867,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.05785123966942152,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19623,7 +19888,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04516129032258065,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19644,7 +19909,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011925042589437829,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -19665,7 +19930,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.12727272727272732,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19686,7 +19951,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.024561403508771895,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19707,7 +19972,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010526315789473717,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19728,7 +19993,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.07407407407407407,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19749,7 +20014,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.021186440677966156,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19770,7 +20035,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.033653846153846145,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -19792,7 +20057,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012704174228675091,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -19815,7 +20080,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011725293132328285,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19836,7 +20101,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04575163398692805,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -19857,7 +20122,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010736196319018454,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -20035,7 +20300,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.025331300574645277,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -20057,7 +20322,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8176943699731903,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -20078,7 +20343,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010235414534288667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20099,7 +20364,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04347826086956519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -20121,7 +20386,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "Asia"
@@ -20143,7 +20408,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.07608695652173914,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20164,7 +20429,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.040590405904059046,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20185,7 +20450,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20206,7 +20471,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.019283746556473802,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -20228,7 +20493,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03431372549019607,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20249,7 +20514,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022580645161290325,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20270,7 +20535,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.022364217252396124,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -20291,7 +20556,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03500000000000003,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20312,7 +20577,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.011482254697286032,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20333,7 +20598,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.032258064516129004,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20354,7 +20619,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016997167138810165,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20375,7 +20640,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.013133208255159512,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20396,7 +20661,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03804347826086951,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20417,7 +20682,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.13636363636363635,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -20439,7 +20704,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.01062215477996964,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -20461,7 +20726,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022727272727272707,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -20483,7 +20748,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.11290322580645162,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20504,7 +20769,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.05785123966942152,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20525,7 +20790,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04516129032258065,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20546,7 +20811,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011925042589437829,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -20567,7 +20832,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.12727272727272732,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20588,7 +20853,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.024561403508771895,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20609,7 +20874,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010526315789473717,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20630,7 +20895,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.07407407407407407,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20651,7 +20916,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.014830508474576232,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20672,7 +20937,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.033653846153846145,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -20694,7 +20959,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012704174228675091,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -20717,7 +20982,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011725293132328285,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20738,7 +21003,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04575163398692805,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20759,7 +21024,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010736196319018454,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -20781,7 +21046,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.013517603147382262,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20802,7 +21067,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8123324396782842,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -20823,7 +21088,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.024008350730688965,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20844,7 +21109,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010235414534288667,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20865,7 +21130,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04347826086956519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Central Asia",
         "Asia"
@@ -20887,7 +21152,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "Asia"
@@ -20909,7 +21174,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.07608695652173914,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20930,7 +21195,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.040590405904059046,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20951,7 +21216,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.060869565217391286,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -20972,7 +21237,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.019283746556473802,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -20994,7 +21259,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03431372549019607,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21015,7 +21280,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022580645161290325,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21036,7 +21301,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.022364217252396124,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -21057,7 +21322,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03500000000000003,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21078,7 +21343,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.032258064516129004,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21099,7 +21364,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.016997167138810165,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21120,7 +21385,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.013133208255159512,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21141,7 +21406,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03804347826086951,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21162,7 +21427,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.13636363636363635,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -21184,7 +21449,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.01062215477996964,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -21206,7 +21471,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.022727272727272707,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -21228,7 +21493,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.11290322580645162,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21249,7 +21514,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.06611570247933884,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21270,7 +21535,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04516129032258065,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21291,7 +21556,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011925042589437829,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Oceania"
       ]
@@ -21312,7 +21577,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.12727272727272732,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21333,7 +21598,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.024561403508771895,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21354,7 +21619,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010526315789473717,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21375,7 +21640,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.07407407407407407,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21396,7 +21661,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.014830508474576232,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21417,7 +21682,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.033653846153846145,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -21439,7 +21704,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.012704174228675091,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -21462,7 +21727,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.011725293132328285,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21483,7 +21748,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.04575163398692805,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21504,7 +21769,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.010736196319018454,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -21526,7 +21791,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7828418230563002,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -21547,7 +21812,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.06748466257668717,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -21722,7 +21987,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -21743,7 +22008,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7855227882037533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -21764,7 +22029,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8016085790884718,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -21785,7 +22050,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.028070175438596467,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -21806,7 +22071,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8203753351206434,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -22247,7 +22512,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -22401,7 +22666,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South Asia",
         "Asia"
@@ -22446,7 +22711,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -22468,7 +22733,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -22532,7 +22797,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Oceania"
       ]
@@ -22681,7 +22946,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -22702,7 +22967,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.45,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -22724,7 +22989,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -22938,7 +23203,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.025055701051479473,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -23093,7 +23358,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8176943699731903,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23224,7 +23489,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.0273972602739726,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -23246,7 +23511,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23267,7 +23532,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.806970509383378,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23437,7 +23702,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7935656836461126,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23458,7 +23723,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7828418230563002,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23479,7 +23744,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7989276139410187,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23500,7 +23765,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.839142091152815,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23521,7 +23786,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7962466487935657,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23542,7 +23807,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8042895442359249,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -23794,7 +24059,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.021225032247977227,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -24029,7 +24294,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "East Asia",
         "Asia"
@@ -24307,7 +24572,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -24350,7 +24615,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -24394,7 +24659,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -24416,7 +24681,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -24458,7 +24723,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.35,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -24479,7 +24744,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -24733,7 +24998,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7667560321715818,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -24754,7 +25019,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.01751162881601065,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -24930,7 +25195,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.7882037533512064,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -24951,7 +25216,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.017435897435897463,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -24972,7 +25237,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8310991957104558,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -24993,7 +25258,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8203753351206434,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25014,7 +25279,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.2962962962962963,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -25035,7 +25300,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.025055701051479473,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -25057,7 +25322,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8364611260053619,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25210,7 +25475,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8337801608579088,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25231,7 +25496,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8418230563002681,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25252,7 +25517,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8230563002680965,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25273,7 +25538,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8498659517426274,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25294,7 +25559,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8605898123324397,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25315,7 +25580,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8632707774798928,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25630,7 +25895,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.025017590493315645,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -25652,7 +25917,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8408488063660478,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -25955,7 +26220,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -26301,7 +26566,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -26323,7 +26588,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -26345,7 +26610,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -26409,7 +26674,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "high",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": []
     },
     {
@@ -26471,7 +26736,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -26492,7 +26757,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -26513,7 +26778,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.870026525198939,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -26687,7 +26952,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8227513227513228,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -26708,7 +26973,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "high",
       "severity_score": 0.04347826086956519,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -26881,7 +27146,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8258575197889182,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -26968,7 +27233,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03835534661592421,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -26991,7 +27256,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8196286472148542,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -27012,7 +27277,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "low",
       "severity_score": 0.03835534661592421,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Southeast Asia",
         "ASEAN",
@@ -27035,7 +27300,7 @@
       "source_name": "IODA (bgp)",
       "confidence": "medium",
       "severity_score": 0.015331933251259589,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -27459,7 +27724,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8143236074270557,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -27480,7 +27745,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.2727272727272727,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -27501,7 +27766,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8408488063660478,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -27522,7 +27787,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8222811671087533,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Europe"
       ]
@@ -27630,7 +27895,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "South America",
         "Americas"
@@ -27803,7 +28068,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -27869,7 +28134,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.1,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -27890,7 +28155,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -28043,7 +28308,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.2,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -28087,7 +28352,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Oceania"
       ]
@@ -28193,7 +28458,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "low",
       "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -28214,7 +28479,7 @@
       "source_name": "RIPE Atlas",
       "confidence": "medium",
       "severity_score": 0.25,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "Europe"
       ]
@@ -28682,7 +28947,7 @@
       "source_name": "IODA (ping-slash24)",
       "confidence": "low",
       "severity_score": 0.27053669222343923,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Africa"
       ]
@@ -28703,7 +28968,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8505747126436781,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -28835,7 +29100,7 @@
       "source_name": "IODA (merit-nt)",
       "confidence": "medium",
       "severity_score": 0.8333333333333334,
-      "updated_at": "2026-12-31T10:26:43.821735+00:00",
+      "updated_at": "2026-12-31T18:32:23.010873+00:00",
       "regions": [
         "Middle East",
         "Asia"
@@ -30143,8 +30408,8 @@
       "source_type": "structured",
       "source_name": "RIPE Atlas",
       "confidence": "medium",
-      "severity_score": 0.15,
-      "updated_at": "2026-12-31T10:26:48.011675+00:00",
+      "severity_score": 0.1,
+      "updated_at": "2026-12-31T18:32:26.888371+00:00",
       "regions": [
         "North America",
         "Americas"
@@ -270696,99 +270961,99 @@
     "top_countries": [
       {
         "label": "United States",
-        "value": 107.006467
+        "value": 120.502389
       },
       {
         "label": "Hong Kong",
-        "value": 47.263303
+        "value": 32.941811
       },
       {
         "label": "Canada",
-        "value": 7.024444
-      },
-      {
-        "label": "Taiwan",
-        "value": 3.894193
+        "value": 6.928996000000001
       },
       {
         "label": "Cyprus",
-        "value": 2.985619
+        "value": 2.87162
       },
       {
         "label": "Malaysia",
-        "value": 2.656107
+        "value": 2.774178
       },
       {
         "label": "United Kingdom",
-        "value": 2.578645
+        "value": 2.575931
+      },
+      {
+        "label": "Taiwan",
+        "value": 2.352164
       },
       {
         "label": "China",
-        "value": 1.9725700000000002
+        "value": 2.174699
+      },
+      {
+        "label": "Netherlands",
+        "value": 1.673783
       },
       {
         "label": "Germany",
-        "value": 1.707318
-      },
-      {
-        "label": "France",
-        "value": 1.347091
+        "value": 1.640975
       }
     ],
     "top_industries": [
       {
         "label": "Computer Software",
-        "value": 23.618009
+        "value": 23.01599
       },
       {
         "label": "Retail",
-        "value": 11.383108
+        "value": 11.620139
       },
       {
         "label": "Information Technology and Services",
-        "value": 10.027012
+        "value": 10.763429
       },
       {
         "label": "US Federal Government",
-        "value": 4.57865
+        "value": 4.364745
       },
       {
         "label": "Internet",
-        "value": 4.324772
+        "value": 4.263654
       },
       {
         "label": "Adult Entertainment",
-        "value": 4.246719
-      },
-      {
-        "label": "Research",
-        "value": 3.491093
+        "value": 4.053417
       },
       {
         "label": "Telecommunications",
-        "value": 3.44513
+        "value": 3.329896
       },
       {
-        "label": "Marketing and Advertising",
-        "value": 3.238453
+        "label": "Research",
+        "value": 3.237259
       },
       {
         "label": "Online Media",
-        "value": 2.644388
+        "value": 3.17181
+      },
+      {
+        "label": "Marketing and Advertising",
+        "value": 3.023263
       }
     ]
   },
   "meta": {
-    "total_events": 12645,
+    "total_events": 12657,
     "countries_count": 166,
     "causes_breakdown": {
-      "unexplained": 6420,
-      "cyber": 2789,
-      "disaster": 3417,
+      "disaster": 3419,
+      "unexplained": 6424,
+      "cyber": 2795,
       "shutdown": 19
     },
     "date_min": "2026-08-10T00:00:00+00:00",
-    "date_max": "2026-12-31T10:26:48.914067+00:00",
+    "date_max": "2026-12-31T18:32:28.050262+00:00",
     "region_options": [
       {
         "value": "all",
@@ -270880,8 +271145,8 @@
         "access": "Free, no key",
         "granularity": "City / ISP",
         "key_required": false,
-        "contributed": 4531,
-        "contributed_label": "4531 outage events",
+        "contributed": 4535,
+        "contributed_label": "4535 outage events",
         "configured": null
       },
       {
@@ -270892,8 +271157,8 @@
         "access": "Free, no key (optional account for higher rate limit)",
         "granularity": "Country (aircraft registry)",
         "key_required": false,
-        "contributed": 4408,
-        "contributed_label": "4408 outage events",
+        "contributed": 4416,
+        "contributed_label": "4416 outage events",
         "configured": null
       },
       {
@@ -270904,8 +271169,8 @@
         "access": "Free, no key",
         "granularity": "Lat/lon",
         "key_required": false,
-        "contributed": 5780,
-        "contributed_label": "5780 cause records",
+        "contributed": 5790,
+        "contributed_label": "5790 cause records",
         "configured": null
       },
       {
@@ -270976,8 +271241,8 @@
         "access": "Free, no key",
         "granularity": "Country",
         "key_required": false,
-        "contributed": 3024,
-        "contributed_label": "3024 cause records",
+        "contributed": 3026,
+        "contributed_label": "3026 cause records",
         "configured": null
       },
       {
